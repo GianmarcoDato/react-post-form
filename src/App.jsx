@@ -19,10 +19,10 @@ function App() {
 				</ul>
 			</div>
 			<div>
-				<input type="text" value={author} />
-				<input type="text" value={title} />
-				<input type="text" value={body} />
-				<input type="text" value={isPublic} />
+				<input type="text" value={author} onChange={e => { setAuthor(e.target.value) }} />
+				<input type="text" value={title} onChange={e => { setTitle(e.target.value) }} />
+				<input type="text" value={body} onChange={e => { setBody(e.target.value) }} />
+				<input type="text" value={isPublic} onChange={e => { setIsPublic(e.target.value) }} />
 
 			</div>
 
