@@ -9,7 +9,14 @@ function App() {
 
   return (
     <>
-
+      <div>
+        <ul>
+          <li>Author: {author}</li>
+          <li>Title:{title}</li>
+          <li>Body:{body}</li>
+          <li>IsPublic:{isPublic}</li>
+        </ul>
+      </div>
     </>
   )
 }
